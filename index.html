@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for u</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/splash.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- ========== SPLASH SCREEN SECTION ========== -->
+    <section id="splashScreen" class="splash-container active">
+        <div class="splash-content">
+            <!-- Foto Romantis -->
+            <div class="photo-container">
+                <img src="assets/images/sebelas.jpg" alt="Kita Berdua" class="romantic-photo">
+                <div class="photo-overlay"></div>
+            </div>
+
+            <!-- Judul -->
+            <h1 class="splash-title">something about you</h1>
+            <p class="splash-subtitle">masukkan code nya sayangg</p>
+
+            <!-- Input Kode -->
+            <div class="code-input-container">
+                <input
+                    type="password"
+                    id="secretCode"
+                    class="code-input"
+                    placeholder="ultah annde"
+                    maxlength="6"
+                    inputmode="numeric"
+                >
+                <button id="submitCode" class="submit-btn">
+                    <span class="btn-text">Buka</span>
+                </button>
+            </div>
+
+            <!-- Error Message (hidden by default) -->
+            <div id="errorMessage" class="error-message">
+                <span class="error-icon">💔</span>
+                <p class="error-text">Kode salah, sayang... Coba lagi ya</p>
+            </div>
+        </div>
+
+        <!-- Dekorasi hati melayang -->
+        <div class="floating-hearts">
+            <span class="heart">❤️</span>
+            <span class="heart">💕</span>
+            <span class="heart">💗</span>
+            <span class="heart">💖</span>
+            <span class="heart">❤️</span>
+        </div>
+    </section>
+
+
+    <!-- ========== MAIN SECTION (Halaman Utama) ========== -->
+    <section id="mainSection" class="main-container">
+
+        <!-- Music Control -->
+        <div class="music-control">
+            <button id="musicToggle" class="music-btn">
+                <span id="musicIcon">🎵</span>
+            </button>
+        </div>
+
+        <!-- Kartu Permintaan Maaf -->
+        <div class="apology-card">
+            <div class="card-header">
+                <span class="card-icon">💌</span>
+            </div>
+
+            <div class="card-body">
+                <h2 class="card-title">sayang anndee.</h2>
+
+                <div class="card-text">
+                    <p>Sayang,</p>
+
+                    <p>saat aku melihatmu, tersenyum begitu manisnya dibawah langit kontemporer, kau terlihat cantik dengan sel sel mati di pipimu, yang membuatku membayangkan betapa mudah moment itu mungkin tidak terjadi, andai dulu belulang moyangmu patah saat berburu, atau migrasi purba memilih jalur yang berbeda, mungkin mutasi genetik tidak akan mempersembahkan perihal organik seindah dirimu, namun untungnya semesta berjalan apa adanya, kau tertawa, dan aku jatuh cinta.</p>
+
+                    <p>Tiada yang lebih pantas aku ucapkan selain kata maaf dan sayangku yang tertuju kepada dirimu, aku hanya lah seseorang yang ingin kamu untuk terus bersama aku, aku lah orang yang selalu memujamu sampai akhir waktu, aku lah orang yang selalu mengingatmu, aku lah orang yang selalu mencintaimu dengan segala kondsisi yang kamu punya. Aku meminta maaf atas kejadian yang telah terjadi akhir akhir ini, aku yang selalu menyalahkan kamu, aku yang selalui egois, aku yang selalu menuntut untuk seperti apa yang kamu mau. tetapi saat ini aku janji akan lebih baik lagi. Akan lebih mendengarkan, lebih memahami, dan lebih menghargai setiap perasaanmu. Aku ingin terus berubah sehingga menjadi yang lebih baik untuk kamu dan untuk kita, aku yang anndee banyak banyak dan beribu maafku ku tujukan kepadamu sayang. Biyu harap anndee masih mau menerima biyu di sisi annnde dan di kehidupan annde, annde tidak harus merasaakan feeling yang annde rasakan sendiri sayang, ada aku dengan senang hati untuk menjadi rumah kedua untukmu sayang.</p>
+
+                    <p class="signature">Dengan sepenuh hati,<br>Yang selalu mencintaimu sayang</p>
+                    <p class="signature">- biyu</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <button id="openModal" class="heart-btn">
+                   For you 1200 from now
+                </button>
+            </div>
+        </div>
+
+        <!-- Tombol Video di Bawah -->
+        <div class="video-section">
+            <button id="videoBtn" class="video-btn">
+                <span class="video-icon">📹</span>
+                <span class="video-text">Nonton Video</span>
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- ========== MODAL LANJUTAN ========== -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close">&times;</button>
+
+            <div class="modal-body">
+                <h3 class="modal-title">Untukmu 1200 tahun dari sekarang</h3>
+
+                <p>Kamu tahu tidak? Setiap kali aku melihat senyummu, dunia terasa lebih berwarna. Setiap tawa kecilmu membuat hari-hariku lebih bermakna.</p>
+
+                <p>Dan dalam perjalanan panjang semesta; di antara daun daun yang berguguran dan binatang yang penuh warna, aku tak lebih hanya belulang, daging, dan sedikit glukosa, yang berharap kau rela memfosil bersama,</p>
+
+                <div class="modal-hearts">
+                    💕 💗 💖 💕 💗
+                </div>
+
+                <p class="modal-quote">"You are the best reason to be better"</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========== VIDEO MODAL ========== -->
+    <div id="videoModal" class="video-modal">
+        <div class="video-modal-content">
+            <button id="closeVideo" class="video-close">&times;</button>
+            <video id="romanticVideo" class="romantic-video" controls>
+                <source src="assets/video/vdf.mp4" type="video/mp4">
+                Browser kamu tidak support video ini.
+            </video>
+        </div>
+    </div>
+
+
+    <!-- ========== AUDIO PLAYER (Hidden) ========== -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/audio/audio.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- ========== JAVASCRIPT FILES ========== -->
+    <script src="js/splash.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
